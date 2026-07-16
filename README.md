@@ -41,12 +41,5 @@ This project builds and compares machine learning models to predict loan default
 - **Visualization:** matplotlib, seaborn
 - **Version Control:** Git, GitHub
 
----
-
-## How to Run
-1. Clone this repository:
-   ```bash
-   git clone https://github.com/yourusername/credit-risk-xgboost.git
----
-
+--
 ## Project Structure
