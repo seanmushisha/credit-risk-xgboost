@@ -42,4 +42,3 @@ This project builds and compares machine learning models to predict loan default
 - **Version Control:** Git, GitHub
 
 --
-## Project Structure
